@@ -125,8 +125,6 @@ for (const path of ['/', '/prodotti/', '/negozio/']) {
   await page.click('text=Mostra la mappa');
   const iframeAfter = await page.$$eval('iframe', (f) => f.length);
   ok('map iframe loads only on request', iframeBefore === 0 && iframeAfter === 1);
-  const sm = await page.$eval('a[href="https://san-marco.com/store-locator"]', (a) => a.target);
-  ok('San Marco directory link present', sm === '_blank');
   const scrolledHeader = await page.$eval('header', (h) => h.className);
   ok('sticky header changes after scroll', /scrolled/.test(scrolledHeader));
   await context.close();

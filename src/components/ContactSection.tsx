@@ -13,13 +13,13 @@ const tips = [
     colour: 'ocra-veneziana',
   },
   {
-    title: 'Porta un riferimento',
-    text: 'Una foto della stanza, un tessuto o un oggetto aiutano a orientarsi tra le tonalità.',
+    title: 'Porta un campione',
+    text: 'Un campione di parete, un tessuto o un oggetto aiutano a trovare la tonalità giusta.',
     colour: 'salvia',
   },
   {
-    title: 'Verifica dal vero',
-    text: 'Guarda il colore in negozio, con calma, lontano dallo schermo del telefono.',
+    title: 'Tocca il colore per vedere la tua stanza',
+    text: 'Nella sezione Colori scegli un campione: la stanza cambia colore. È un\'anteprima, poi guardalo dal vero in negozio.',
     colour: 'rosa-intonaco',
   },
 ];

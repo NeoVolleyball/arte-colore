@@ -8,7 +8,6 @@ import { Layout } from '../components/Layout';
 import { OffersSection } from '../components/OffersSection';
 import { ProductDeck } from '../components/ProductDeck';
 import { ShopGallery } from '../components/ShopGallery';
-import { SanMarcoSection } from '../components/SanMarcoSection';
 import { SpcFloorCard } from '../components/SpcFloorCard';
 import { WallpaperSection } from '../components/WallpaperSection';
 import { WorksGallery } from '../components/WorksGallery';
@@ -27,7 +26,6 @@ export function HomePage() {
       {hasWorks ? <WorksGallery /> : null}
       <ColourExplorer />
       <InspirationGallery />
-      <SanMarcoSection />
       <ContactSection />
     </Layout>
   );
