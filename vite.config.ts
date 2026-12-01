@@ -130,6 +130,8 @@ export default defineConfig(({ mode }) => {
       environment: 'jsdom',
       globals: true,
       setupFiles: ['./vitest.setup.ts'],
+      // the file archive app has its own tests (area/)
+      exclude: ['**/node_modules/**', 'dist/**', 'area/**'],
       css: { modules: { classNameStrategy: 'non-scoped' } },
     },
   };
