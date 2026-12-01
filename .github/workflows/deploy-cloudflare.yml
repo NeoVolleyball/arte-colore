@@ -1,0 +1,63 @@
+# Builds the site for its real domain and publishes it on Cloudflare Pages.
+# It stays idle until two repository secrets exist (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN   (permission: Cloudflare Pages: Edit)
+#   CLOUDFLARE_ACCOUNT_ID
+# Optional repository variable SITE_URL (default https://artecoloresrl.com).
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main, claude/nifty-mendel-0o6v07]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://artecoloresrl.com' }}
+    steps:
+      - name: Check secrets
+        id: check
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Cloudflare secrets not set yet: skipping."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.ready == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.check.outputs.ready == 'true'
+        run: npm ci
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+
+      - name: Build (typecheck, bundle, prerender)
+        if: steps.check.outputs.ready == 'true'
+        run: npm run build
+        env:
+          VITE_BASE: /
+          VITE_SITE_URL: ${{ env.SITE_URL }}
+
+      - name: Create the Pages project (first time only)
+        if: steps.check.outputs.ready == 'true'
+        continue-on-error: true
+        run: npx --yes wrangler@3 pages project create arte-colore --production-branch main
+
+      - name: Publish
+        if: steps.check.outputs.ready == 'true'
+        run: npx --yes wrangler@3 pages deploy dist --project-name arte-colore --branch main --commit-dirty=true
