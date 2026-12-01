@@ -48,6 +48,15 @@ jobs:
           VITE_BASE: ${{ steps.pages.outputs.base_path }}/
           VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}
 
+      # File archive app (area/). Without Supabase settings it builds the demo version.
+      - name: Build file archive (demo) into /area/
+        working-directory: area
+        run: |
+          npm ci
+          npm test
+          npm run build
+          mkdir -p ../dist/area && cp -r dist/. ../dist/area/
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
