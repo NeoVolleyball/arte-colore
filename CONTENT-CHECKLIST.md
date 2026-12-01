@@ -106,3 +106,9 @@ Prices, promotions, testimonials, review counts or ratings, awards, certificatio
 - [x] "Linea Belle Arti" rimosso: Belle Arti è un marchio/reparto diverso da San Marco e il link portava al sito San Marco.
 - [x] Link Belle Arti rimesso, ora verso il marchio giusto: Maimeri (www.maimeri.it), visto negli scaffali del negozio. Da confermare con Luca che sia il marchio principale.
 - [ ] Altre segnalazioni di Luca ("questi due", "e questo"): screenshot ancora da vedere.
+
+## Dicembre 2026 (richieste del negozio)
+
+- [x] Sezione "Colorificio San Marco" (rete rivenditori, altri marchi, Belle Arti/Maimeri) **rimossa dal sito** su richiesta del negozio, con il link "San Marco" nel footer. Le foto del negozio restano.
+- [x] "Prima di venire a trovarci": "Porta un riferimento" → "Porta un campione"; "Verifica dal vero" → "Tocca il colore per vedere la tua stanza" (testi di accompagnamento adattati). Da confermare con Luca il senso del secondo.
+

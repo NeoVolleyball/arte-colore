@@ -40,21 +40,6 @@ export const business = {
     { label: 'Lunedì – Venerdì', hours: '8.00–12.30 · 15.00–19.00', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], slots: [['08:00', '12:30'], ['15:00', '19:00']] },
     { label: 'Sabato', hours: '8.00–12.00', days: ['Saturday'], slots: [['08:00', '12:00']] },
   ] as const,
-  /** Other brands sold in the shop, besides San Marco (confirmed by the owner). */
-  otherBrands: ['Colorificio San Marinese', 'Impa'] as const,
-  sanMarco: {
-    statement: 'Arte Colore è presente nella rete di rivenditori San Marco.',
-    /** Official site; en.san-marco.com is the address that is live (www.san-marco.com did not open for the owner, Nov 2026). */
-    siteUrl: 'https://en.san-marco.com/',
-    /** Official logo file (e.g. '/images/san-marco/logo.svg' in public/), only with San Marco's permission.
-     *  While `null` a typographic badge is shown instead. */
-    logo: null as null | string,
-  },
-  /** Fine-art colours seen in the shop photos (Maimeri shelf). Separate brand from San Marco. */
-  belleArti: {
-    brand: 'Maimeri',
-    siteUrl: 'https://www.maimeri.it/',
-  },
   /** Service confirmed by the shop owner. */
   labour: 'Forniamo anche manodopera per pittura e posa carta da parati',
   social: {

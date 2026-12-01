@@ -18,9 +18,6 @@ export function SiteFooter() {
                 <a href={item.href}>{item.label}</a>
               </li>
             ))}
-            <li>
-              <a href="#san-marco">San Marco</a>
-            </li>
           </ul>
         </nav>
 
