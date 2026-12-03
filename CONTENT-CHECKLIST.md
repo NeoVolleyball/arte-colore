@@ -87,7 +87,7 @@ Prices, promotions, testimonials, review counts or ratings, awards, certificatio
 ## Risposta di Luca (20 nov 2026)
 - [x] Offerte: per ora nessuna. Sezione e voce di menu nascoste (`SHOW_DEMO_OFFERS = false` in `src/content/offerte.ts`). Per riattivarle basta aggiungere offerte reali (senza `demo: true`).
 - [x] Orari: lun-ven 8.00-12.30 / 15.00-19.00, sabato 8.00-12.00 (contatti, footer, dati strutturati).
-- [x] Email pubblica: info@artecolorearl.it. Esistono anche commerciale@ e amministrazione@ (non pubblicate).
+- [x] Email pubblica: info@artecoloresrl.it. Esistono anche commerciale@ e amministrazione@ (non pubblicate).
 - [x] Marchi: San Marco, Colorificio San Marinese, Impa.
 - [x] Logo: logo ufficiale inviato dal titolare (21 nov 2026), in `public/images/logo/`; usato in header, footer, intro, pagine legali, anteprima social e favicon. Il vecchio wordmark provvisorio è stato rimosso.
 - [x] Miscelazione colori: non indicata sul sito (servizio dato per scontato).

@@ -34,7 +34,7 @@ export const business = {
     e164: '+39041990950',
   },
   /** Public e-mail, confirmed by the owner (Nov 2026). */
-  email: 'info@artecolorearl.it',
+  email: 'info@artecoloresrl.it',
   /** Opening hours, confirmed by the owner (Nov 2026). `days` uses schema.org day names. */
   openingHours: [
     { label: 'Lunedì – Venerdì', hours: '8.00–12.30 · 15.00–19.00', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], slots: [['08:00', '12:30'], ['15:00', '19:00']] },

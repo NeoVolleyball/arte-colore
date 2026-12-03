@@ -7,7 +7,7 @@ describe('business data', () => {
     expect(business.address.postalCode).toBe('30038');
     expect(business.phone.href).toBe('tel:+39041990950');
     expect(business.vatNumber).toBe('04463040271');
-    expect(business.email).toBe('info@artecolorearl.it');
+    expect(business.email).toBe('info@artecoloresrl.it');
     expect(business.openingHours.map((o) => o.hours)).toEqual(['8.00–12.30 · 15.00–19.00', '8.00–12.00']);
   });
 
@@ -22,7 +22,7 @@ describe('business data', () => {
     const sd = structuredData('') as Record<string, unknown>;
     expect(sd.name).toBe('Arte Colore');
     expect(sd.telephone).toBe('+39041990950');
-    expect(sd.email).toBe('info@artecolorearl.it');
+    expect(sd.email).toBe('info@artecoloresrl.it');
     expect(sd.openingHoursSpecification).toHaveLength(3);
     for (const k of ['geo', 'aggregateRating', 'review', 'sameAs', 'url']) {
       expect(sd).not.toHaveProperty(k);
