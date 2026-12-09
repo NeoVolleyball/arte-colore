@@ -8,10 +8,10 @@ Read this first. It summarises a previous chat that built and deployed this site
 - Content rules: only verified business facts. Hours, email, socials, extra categories and services are unconfirmed; they're listed in `CONTENT-CHECKLIST.md`, not on the site.
 
 ## GitHub / deployment
-- Repo: `NeoVolleyball/arte-colore` (public). Branches `main` and `claude/nifty-mendel-0o6v07` hold the same code. `magic-ui-phase1` (a Magic UI rework) was merged and then reverted by `restore-old-site`.
+- Repo: `NeoVolleyball/arte-colore` (public). Branches `main` and `main-site` hold the same code. `magic-ui-phase1` (a Magic UI rework) was merged and then reverted by `restore-old-site`.
 - Live site (GitHub Pages): https://neovolleyball.github.io/arte-colore/
 - Deployed by `.github/workflows/deploy-pages.yml` (lint, tests, build with base path `/arte-colore/`, deploy).
-- **Gotcha:** the repo's default branch is still `claude/nifty-mendel-0o6v07`, and GitHub Pages only deploys from the default branch. Either change the default to `main` (Settings → General), or run the workflow on the default branch.
+- **Gotcha:** the repo's default branch is still `main-site`, and GitHub Pages only deploys from the default branch. Either change the default to `main` (Settings → General), or run the workflow on the default branch.
 
 ## Open issue (why this note exists)
 The owner has a **different version of the site on their own computer** that was never pushed to GitHub. The live site shows the GitHub version, not theirs.
