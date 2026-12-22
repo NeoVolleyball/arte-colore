@@ -28,10 +28,12 @@ export function PrivacyPage() {
       <h2>Quali dati trattiamo e perché</h2>
       <ul>
         <li>
-          <strong>Dati di navigazione.</strong> Come ogni sito, il servizio che lo ospita registra in modo automatico
-          alcuni dati tecnici (per esempio indirizzo IP, data e ora, pagina richiesta, tipo di browser) per far
+          <strong>Dati di navigazione.</strong> Come ogni sito, il servizio che lo ospita (Cloudflare) registra in modo
+          automatico alcuni dati tecnici (per esempio indirizzo IP, data e ora, pagina richiesta, tipo di browser) per far
           funzionare il sito e proteggerlo da abusi. Noi non li usiamo per identificarti. Base giuridica: legittimo
-          interesse a garantire il funzionamento e la sicurezza del sito (art. 6.1.f).
+          interesse a garantire il funzionamento e la sicurezza del sito (art. 6.1.f). Se digiti l’indirizzo senza “www”,
+          la richiesta passa prima dal servizio di reindirizzamento redirect.pizza, che tratta gli stessi tipi di dati
+          tecnici per portarti al sito.
         </li>
         <li>
           <strong>Dati che ci invii tu.</strong> Se ci scrivi un’e-mail o ci chiami, usiamo i dati che ci dai (nome,
@@ -51,8 +53,8 @@ export function PrivacyPage() {
 
       <h2>A chi comunichiamo i dati</h2>
       <p>
-        I dati possono essere trattati dal fornitore che ospita il sito e da Google (solo per la mappa, se la apri). Non
-        vendiamo i dati e non li diamo ad altri per scopi di marketing. Alcuni fornitori possono trattare i dati anche
+        I dati possono essere trattati da Cloudflare (che ospita il sito), da redirect.pizza (solo per il
+        reindirizzamento all’indirizzo con “www”) e da Google (solo per la mappa, se la apri). Non vendiamo i dati e non li diamo ad altri per scopi di marketing. Alcuni fornitori possono trattare i dati anche
         fuori dallo Spazio economico europeo, con le garanzie previste dal GDPR (per esempio le clausole contrattuali
         standard).
       </p>
