@@ -47,13 +47,16 @@ export function PrivacyPage() {
         </li>
       </ul>
       <p>
-        Il sito non usa strumenti di statistica né di pubblicità e non fa profilazione. Non prendiamo decisioni
-        automatizzate sui dati.
+        Per contare le visite usiamo Cloudflare Web Analytics, che non usa cookie né memorizza dati nel tuo browser. Ci
+        mostra statistiche aggregate (per esempio pagine viste, provenienza, tipo di browser e velocità di
+        caricamento), sulla base del nostro legittimo interesse a capire come viene usato il sito (art. 6.1.f). Puoi
+        opporti scrivendo ai contatti qui sopra. Il sito non usa strumenti di pubblicità e non fa profilazione. Non
+        prendiamo decisioni automatizzate sui dati.
       </p>
 
       <h2>A chi comunichiamo i dati</h2>
       <p>
-        I dati possono essere trattati da Cloudflare (che ospita il sito), da redirect.pizza (solo per il
+        I dati possono essere trattati da Cloudflare (che ospita il sito e conta le visite), da redirect.pizza (solo per il
         reindirizzamento all’indirizzo con “www”) e da Google (solo per la mappa, se la apri). Non vendiamo i dati e non li diamo ad altri per scopi di marketing. Alcuni fornitori possono trattare i dati anche
         fuori dallo Spazio economico europeo, con le garanzie previste dal GDPR (per esempio le clausole contrattuali
         standard).
@@ -83,7 +86,7 @@ export function PrivacyPage() {
 
       <h2>Modifiche</h2>
       <p>
-        Se il sito cambia (per esempio se aggiungiamo un modulo di contatto o strumenti di statistica) aggiorneremo
+        Se il sito cambia (per esempio se aggiungiamo un modulo di contatto o nuovi strumenti) aggiorneremo
         questa pagina e la data in alto.
       </p>
     </LegalPage>

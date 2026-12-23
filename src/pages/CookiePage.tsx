@@ -8,7 +8,8 @@ export function CookiePage() {
     <LegalPage title="Cookie">
       <p>
         Questa pagina spiega quali cookie e tecnologie simili usa il sito di {business.brand}. In breve:{' '}
-        <strong>il sito non usa cookie di profilazione né di statistica, e non mostra pubblicità.</strong>
+        <strong>il sito non usa cookie di profilazione né di statistica, e non mostra pubblicità.</strong>{' '}
+        Le visite sono contate con Cloudflare Web Analytics, che non usa cookie né memorizza dati nel tuo browser.
       </p>
 
       <h2>Cosa usa il sito</h2>

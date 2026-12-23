@@ -4,7 +4,7 @@ import { Logo } from '../components/Logo';
 import styles from './LegalPage.module.css';
 
 /** Last edit of the legal texts (shown on both pages). */
-export const LEGAL_UPDATED = '22 dicembre 2026';
+export const LEGAL_UPDATED = '23 dicembre 2026';
 
 /** Shell shared by the Cookie and Privacy pages: small header, text column, footer links. */
 export function LegalPage({ title, children }: { title: string; children: React.ReactNode }) {
